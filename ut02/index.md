@@ -24,7 +24,7 @@ Las cuatro letras forman una cadena que se lee de izquierda a derecha, y cada es
 
 ## El laboratorio y la aplicación
 
-Seguimos con **el mismo laboratorio y la misma aplicación** de la UT01: la API de Node.js con Express y su imagen ya publicada en el registro. Todo se hace en tu propio ordenador y los ficheros de esta unidad están en el proyecto `modulo5168-lab` que ya tienes en Gitea (consulta la [guía de instalación del laboratorio](../laboratorio/), en especial el apartado 11bis, si algo no arranca):
+Seguimos con **el mismo laboratorio y la misma aplicación** de la UT01: la API de Node.js con Express y su imagen ya publicada en el registro. Todo se hace en tu máquina virtual del laboratorio y los ficheros de esta unidad están en el proyecto `modulo5168-lab` que ya tienes en Gitea (consulta la [guía de instalación del laboratorio](../laboratorio/), en especial el apartado 11bis, si algo no arranca):
 
 | Ruta del proyecto | Qué contiene                                                                  |
 |-------------------|-------------------------------------------------------------------------------|
