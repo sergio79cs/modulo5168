@@ -7,7 +7,7 @@
 | Dato | Detalle |
 |---|---|
 | Finalidad | Base para el criterio a |
-| Herramientas | Jenkins y Gitea, en Docker, en el ordenador de cada alumno |
+| Herramientas | Jenkins y Gitea, en Docker, dentro de la máquina virtual (.ova) de cada alumno |
 | Requisito previo | Laboratorio levantado (Jenkins y Gitea) y un Job de tipo Pipeline creado en sesiones anteriores |
 
 ## 1. Objetivos de la sesión
@@ -151,14 +151,16 @@ Si Git pide usuario y contraseña, son los de Gitea (`aula` / `aula1234`). Compr
 
 ### Paso 4. Credenciales
 
-El repositorio del laboratorio ya tiene su credencial en Jenkins (`gitea-cred`, creada en la UT01). Úsala en el paso siguiente; no hay que generar ningún token nuevo.
+Jenkins ya trae en la VM del laboratorio la credencial `gitea-cred` (usuario `aula` y token de Gitea): no hay que crear ninguna ni generar ningún token nuevo. Compruébalo en **Manage Jenkins → Credentials → System → Global credentials**.
+
+Si no aparece (VM anterior), usa `gitea-registry`, la que creaste en la sesión 8 de la UT01 (apartado 2.2), o créala siguiendo ese apartado.
 
 ### Paso 5. Crear el Job desde SCM
 
 1. **Nuevo Item → Pipeline** con el nombre `ut02-s3-tunombre`. No modifiques el job `modulo5168-demo`.
 2. En la sección **Pipeline**, cambia **Definition** a **Pipeline script from SCM**.
 3. **SCM:** Git. **Repository URL:** `http://gitea:3000/aula/modulo5168-lab.git` (nombre del contenedor de Gitea, no `localhost`).
-4. **Credentials:** `gitea-cred`.
+4. **Credentials:** `gitea-cred` (o `gitea-registry` si es la que tienes).
 5. **Branch Specifier:** `*/main`. **Script Path:** `ut02-s3/Jenkinsfile`.
 6. Guarda con **Save**.
 
@@ -266,7 +268,7 @@ Ese valor irá en la URL del webhook (paso 4). Es un secreto del laboratorio: no
 
 **Qué es lo que vas a crear.** Un webhook es una regla guardada en Gitea que dice: «cuando ocurra este evento en este repositorio, haz esta petición HTTP a esta dirección». Aquí el evento es un *push* y la petición es una llamada a Jenkins. Jenkins recibe el aviso, mira si algún Job usa ese repositorio con **Poll SCM** activado y, si lo encuentra, lanza un build. El webhook no envía el código: solo avisa de que hay algo nuevo.
 
-**Dónde se crea.** En Gitea, dentro del repositorio `modulo5168-lab`: **Configuración → Webhooks**. Si ya hay uno que apunta a Jenkins, comprueba que su URL coincide con la del campo siguiente y pasa al punto 6. Si no, pulsa **Añadir webhook → Gitea** y rellena los campos así:
+**Dónde se crea.** En Gitea, dentro del repositorio `modulo5168-lab`: **Configuración → Webhooks**. Si ya hay uno que apunta a Jenkins, comprueba que su URL coincide con la del campo siguiente y pasa directamente a **Probar entrega** (más abajo, en «Después de guardar»). Si no, pulsa **Añadir webhook → Gitea** y rellena los campos así:
 
 | Campo | Valor | Para qué sirve |
 |---|---|---|
