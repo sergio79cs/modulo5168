@@ -356,7 +356,7 @@ Herramientas de depuración: **Recent Deliveries** en el webhook de Gitea (petic
 - Captura del Job configurado como *Pipeline script from SCM* (URL, rama y Script Path visibles).
 - Captura de la entrega del webhook en Gitea con respuesta 200.
 - Captura del build disparado automáticamente, con su causa y el commit que lo provocó.
-- Captura del cambio del Jenkinsfile (etapa *Test*) reflejado en el build sin haber tocado la interfaz de Jenkins.
+- Captura del build lanzado por el push en la que se vea la etapa *Test* (Console Output o Stage View), prueba de que el cambio vino del repositorio y no de la interfaz de Jenkins.
 
 ### 8.2 Preguntas de comprobación (en parejas)
 
