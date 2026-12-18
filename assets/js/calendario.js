@@ -46,7 +46,7 @@ const EVENTOS = [
 const UNIDADES = [
   { ut: 1, titulo: "Del código al artefacto", ra: "RA1", url: "ut01/" },
   { ut: 2, titulo: "Preparación del entorno", ra: "RA2", url: "ut02/" },
-  { ut: 3, titulo: "Material en preparación", ra: "RA3", url: null },
+  { ut: 3, titulo: "Despliegue de la nueva versión", ra: "RA3", url: "ut03/" },
   { ut: 4, titulo: "Material en preparación", ra: "RA4", url: null }
 ];
 
@@ -71,5 +71,13 @@ const SESIONES = [
   { ut: 2, n: 9, corto: "Despliegue", titulo: "Ejecución y comprobación del despliegue", criterio: "RA2.c", url: "ut02/sesion9.html", dias: 1 },
   { ut: 2, n: 10, corto: "Errores", titulo: "Manejo de errores: detener el pipeline", criterio: "RA2.d", url: "ut02/sesion10.html", dias: 1 },
   { ut: 2, n: 11, corto: "Limpieza", titulo: "Destrucción de objetos intermedios", criterio: "RA2.d", url: "ut02/sesion11.html", dias: 1 },
-  { ut: 2, n: 12, corto: "Integradora", titulo: "Práctica integradora y cierre", criterio: "RA2.a–d", url: "ut02/sesion12.html", dias: 1 }
+  { ut: 2, n: 12, corto: "Integradora", titulo: "Práctica integradora y cierre", criterio: "RA2.a–d", url: "ut02/sesion12.html", dias: 1 },
+  { ut: 3, n: 1, corto: "Previas", titulo: "Aplicaciones previas al despliegue", criterio: "RA3.a", url: "ut03/sesion1.html", dias: 1 },
+  { ut: 3, n: 2, corto: "Instalación", titulo: "Instalar las dependencias desde el pipeline", criterio: "RA3.a", url: "ut03/sesion2.html", dias: 1 },
+  { ut: 3, n: 3, corto: "Estáticas", titulo: "Dependencias estáticas y repositorios del software", criterio: "RA3.a", url: "ut03/sesion3.html", dias: 1 },
+  { ut: 3, n: 4, corto: "Estrategias", titulo: "Instalar la nueva versión: estrategias de despliegue", criterio: "RA3.b", url: "ut03/sesion4.html", dias: 1 },
+  { ut: 3, n: 5, corto: "Integración", titulo: "Artefactos de integración", criterio: "RA3.b", url: "ut03/sesion5.html", dias: 1 },
+  { ut: 3, n: 6, corto: "Validación", titulo: "El script de validación de la instalación", criterio: "RA3.b", url: "ut03/sesion6.html", dias: 1 },
+  { ut: 3, n: 7, corto: "Pruebas", titulo: "Pruebas de integración automáticas", criterio: "RA3.c", url: "ut03/sesion7.html", dias: 1 },
+  { ut: 3, n: 8, corto: "Integradora", titulo: "Práctica integradora y cierre", criterio: "RA3.a–c", url: "ut03/sesion8.html", dias: 1 }
 ];
